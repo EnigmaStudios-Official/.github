@@ -1,17 +1,15 @@
+
 # 🧩 EnigmaStudios
 
 ### Building ideas. Creating technology. Connecting developers.
-
 ### Construyendo ideas. Creando tecnología. Conectando desarrolladores.
 
-\<p align="center">
-&#x20; \<a href="#-english">🇬🇧 English\</a> ·
-&#x20; \<a href="#-español">🇪🇸 Español\</a>
-\</p>
+<p align="center">
+  <a href="#-english">🇬🇧 English</a> ·
+  <a href="#-español">🇪🇸 Español</a>
+</p>
 
 ---
-
-\<a name="-english">\</a>
 
 # 🇬🇧 English
 
@@ -21,20 +19,20 @@
 
 We believe that great ideas deserve to become great projects. Through development, creativity and collaboration, we aim to build useful digital experiences and contribute to the open-source ecosystem.
 
-**Explore. Develop. Innovate.**
+> Explore. Develop. Innovate.
 
 ## 🚀 What We Do
 
 Our projects cover different areas of the technology ecosystem.
 
-| Area                    | Description                                        |
-| ----------------------- | -------------------------------------------------- |
-| 💻 Software Development | Applications, utilities and digital solutions.     |
-| 🌐 Open Source          | Public repositories and community-driven projects. |
-| 🎮 Gaming Development   | Plugins, tools and gaming-related projects.        |
-| 🤖 Bots & Automation    | Bots, integrations and automated systems.          |
-| 🛠️ Developer Tools     | Tools designed to improve development workflows.   |
-| 🎨 Digital Creativity   | Combining technology, design and innovation.       |
+| Area | Description |
+|---|---|
+| 💻 Software Development | Applications, utilities and digital solutions. |
+| 🌐 Open Source | Public repositories and community-driven projects. |
+| 🎮 Gaming Development | Plugins, tools and gaming-related projects. |
+| 🤖 Bots & Automation | Bots, integrations and automated systems. |
+| 🛠️ Developer Tools | Tools designed to improve development workflows. |
+| 🎨 Digital Creativity | Combining technology, design and innovation. |
 
 ## 🛠️ Technologies
 
@@ -76,15 +74,19 @@ Every constructive contribution is appreciated!
 
 ## 🌐 Connect With Us
 
-| Platform   | Link                                              |
-| ---------- | ------------------------------------------------- |
-| 💻 GitHub  | [EnigmaStudios](https://github.com/EnigmaStudios) |
+| Platform | Link |
+|---|---|
+| 💻 GitHub | [EnigmaStudios](https://github.com/EnigmaStudios) |
 | 💬 Discord | [Join our community](https://dc.gg/enigmastudios) |
-| 🐦 X       | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf) |
+| 🐦 X | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf) |
+
+## 📜 Open Source
+
+We support open-source development and believe in making technology more accessible.
+
+Each repository is governed by its own license. Please check the corresponding repository before using, modifying or distributing its code.
 
 ---
-
-\<a name="-español">\</a>
 
 # 🇪🇸 Español
 
@@ -94,20 +96,20 @@ Every constructive contribution is appreciated!
 
 Creemos que las grandes ideas merecen convertirse en grandes proyectos. A través del desarrollo, la creatividad y la colaboración, buscamos construir experiencias digitales útiles y contribuir al ecosistema del código abierto.
 
-**Explorar. Desarrollar. Innovar.**
+> Explorar. Desarrollar. Innovar.
 
 ## 🚀 Qué hacemos
 
 Nuestros proyectos abarcan diferentes áreas del ecosistema tecnológico.
 
-| Área                                  | Descripción                                                     |
-| ------------------------------------- | --------------------------------------------------------------- |
-| 💻 Desarrollo de software             | Aplicaciones, utilidades y soluciones digitales.                |
-| 🌐 Código abierto                     | Repositorios públicos y proyectos colaborativos.                |
-| 🎮 Desarrollo gaming                  | Plugins, herramientas y proyectos relacionados con videojuegos. |
-| 🤖 Bots y automatización              | Bots, integraciones y sistemas automatizados.                   |
-| 🛠️ Herramientas para desarrolladores | Utilidades para mejorar los flujos de trabajo.                  |
-| 🎨 Creatividad digital                | Combinamos tecnología, diseño e innovación.                     |
+| Área | Descripción |
+|---|---|
+| 💻 Desarrollo de software | Aplicaciones, utilidades y soluciones digitales. |
+| 🌐 Código abierto | Repositorios públicos y proyectos colaborativos. |
+| 🎮 Desarrollo gaming | Plugins, herramientas y proyectos relacionados con videojuegos. |
+| 🤖 Bots y automatización | Bots, integraciones y sistemas automatizados. |
+| 🛠️ Herramientas para desarrolladores | Utilidades para mejorar los flujos de trabajo. |
+| 🎨 Creatividad digital | Combinamos tecnología, diseño e innovación. |
 
 ## 🛠️ Tecnologías
 
@@ -149,24 +151,30 @@ Puedes colaborar de diferentes maneras:
 
 ## 🌐 Conecta con nosotros
 
-| Plataforma | Enlace                                                   |
-| ---------- | -------------------------------------------------------- |
-| 💻 GitHub  | [EnigmaStudios](https://github.com/EnigmaStudios)        |
+| Plataforma | Enlace |
+|---|---|
+| 💻 GitHub | [EnigmaStudios](https://github.com/EnigmaStudios) |
 | 💬 Discord | [Únete a nuestra comunidad](https://dc.gg/enigmastudios) |
-| 🐦 X       | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf)        |
+| 🐦 X | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf) |
+
+## 📜 Código abierto
+
+Apoyamos el desarrollo de código abierto y creemos en hacer que la tecnología sea cada vez más accesible.
+
+Cada repositorio cuenta con su propia licencia. Consulta siempre la licencia correspondiente antes de utilizar, modificar o distribuir su código.
 
 ---
 
-\<div align="center">
-
-# 🧩 EnigmaStudios
-
-### Building ideas. Creating technology.
-
-### Construyendo ideas. Creando tecnología.
-
-**Made with creativity, passion and code.**
-
-[GitHub](https://github.com/EnigmaStudios) · [Discord](https://dc.gg/enigmastudios) · [X](https://x.com/EnigmaStudiosOf)
-
-\</div>
+<p align="center">
+  <strong>🧩 EnigmaStudios</strong>
+  <br>
+  Building ideas. Creating technology.
+  <br>
+  Construyendo ideas. Creando tecnología.
+  <br><br>
+  <a href="https://github.com/EnigmaStudios">GitHub</a> ·
+  <a href="https://dc.gg/enigmastudios">Discord</a> ·
+  <a href="https://x.com/EnigmaStudiosOf">X</a>
+  <br><br>
+  <i>Made with creativity, passion and code.</i>
+</p>
