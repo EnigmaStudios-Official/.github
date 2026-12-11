@@ -1,5 +1,5 @@
 
-# 🧩 EnigmaStudios
+<center># 🧩 EnigmaStudios</center>
 
 ### Building ideas. Creating technology. Connecting developers.
 ### Construyendo ideas. Creando tecnología. Conectando desarrolladores.
