@@ -1,5 +1,5 @@
 
-<p align="center"># 🧩 EnigmaStudios</p>
+<p align="center"><h1>🧩 EnigmaStudios</h1></p>
 
 <p align="center">### Building ideas. Creating technology. Connecting developers.</p>
 <p align="center">### Construyendo ideas. Creando tecnología. Conectando desarrolladores.</p>
