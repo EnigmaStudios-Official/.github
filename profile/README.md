@@ -1,8 +1,8 @@
 
 <h1><p align="center">🧩 EnigmaStudios</p></h1>
 
-<p align="center">### Building ideas. Creating technology. Connecting developers.</p>
-<p align="center">### Construyendo ideas. Creando tecnología. Conectando desarrolladores.</p>
+<h3><p align="center">Building ideas. Creating technology. Connecting developers.</p></h3>
+<h3><p align="center">Construyendo ideas. Creando tecnología. Conectando desarrolladores.</p></h3>
 
 <p align="center">
   <a href="#-english">🇬🇧 English</a> ·
