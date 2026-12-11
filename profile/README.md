@@ -76,7 +76,6 @@ Every constructive contribution is appreciated!
 
 | Platform | Link |
 |---|---|
-| 💻 GitHub | [EnigmaStudios](https://github.com/EnigmaStudios) |
 | 💬 Discord | [Join our community](https://dc.gg/enigmastudios) |
 | 🐦 X | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf) |
 
@@ -153,7 +152,6 @@ Puedes colaborar de diferentes maneras:
 
 | Plataforma | Enlace |
 |---|---|
-| 💻 GitHub | [EnigmaStudios](https://github.com/EnigmaStudios) |
 | 💬 Discord | [Únete a nuestra comunidad](https://dc.gg/enigmastudios) |
 | 🐦 X | [@EnigmaStudiosOf](https://x.com/EnigmaStudiosOf) |
 
