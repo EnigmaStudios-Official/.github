@@ -172,7 +172,7 @@ Cada repositorio cuenta con su propia licencia. Consulta siempre la licencia cor
   <br>
   Construyendo ideas. Creando tecnología.
   <br><br>
-  <a href="https://github.com/EnigmaStudios">GitHub</a> ·
+  <a href="https://github.com/EnigmaStudios-Official">GitHub</a> ·
   <a href="https://dc.gg/enigmastudios">Discord</a> ·
   <a href="https://x.com/EnigmaStudiosOf">X</a>
   <br><br>
